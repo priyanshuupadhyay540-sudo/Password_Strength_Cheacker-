@@ -22,9 +22,7 @@ A Python application that checks the strength of a password based on various sec
 
 python password_strength_checker1.py
 
-#Author
-Priyanshu Upadhyay
 
 
 ## Author
-Divyanshu
+Priyanshu Upadhyay
